@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Blogr - A modern publishing platform. Grow your audience and build your online brand.">
+  <meta name="author" content="Blogr">
+  <meta property="og:title" content="Blogr Landing Page">
+  <meta property="og:description" content="A modern publishing platform. Grow your audience and build your online brand.">
+  <meta property="og:type" content="website">
+  <title>Blogr - Modern Publishing Platform</title>
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@300;400;600;700&family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Skip to main content for accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Hero Section -->
+  <header class="header">
+    <div class="header__pattern" aria-hidden="true"></div>
+    <div class="container">
+      <!-- Navigation -->
+      <nav class="nav" aria-label="Main navigation">
+        <div class="nav__left">
+          <a href="#" class="nav__logo" aria-label="Blogr Home">
+            <img src="images/logo.svg" alt="Blogr" width="101" height="40">
+          </a>
+
+          <button class="nav__toggle" aria-expanded="false" aria-controls="main-menu" aria-label="Toggle navigation menu">
+            <img src="images/icon-hamburger.svg" alt="" class="nav__hamburger" width="32" height="18">
+            <img src="images/icon-close.svg" alt="" class="nav__close" width="26" height="26">
+          </button>
+
+          <div class="nav__menu" id="main-menu">
+            <ul class="nav__list">
+              <!-- Product Dropdown -->
+              <li class="nav__item dropdown">
+                <button class="dropdown__trigger" aria-expanded="false" aria-haspopup="true">
+                  Product
+                  <img src="images/icon-arrow-light.svg" alt="" class="dropdown__arrow dropdown__arrow--light" width="10" height="7">
+                  <img src="images/icon-arrow-dark.svg" alt="" class="dropdown__arrow dropdown__arrow--dark" width="10" height="7">
+                </button>
+                <ul class="dropdown__menu" aria-label="Product submenu">
+                  <li><a href="#">Overview</a></li>
+                  <li><a href="#">Pricing</a></li>
+                  <li><a href="#">Marketplace</a></li>
+                  <li><a href="#">Features</a></li>
+                  <li><a href="#">Integrations</a></li>
+                </ul>
+              </li>
+
+              <!-- Company Dropdown -->
+              <li class="nav__item dropdown">
+                <button class="dropdown__trigger" aria-expanded="false" aria-haspopup="true">
+                  Company
+                  <img src="images/icon-arrow-light.svg" alt="" class="dropdown__arrow dropdown__arrow--light" width="10" height="7">
+                  <img src="images/icon-arrow-dark.svg" alt="" class="dropdown__arrow dropdown__arrow--dark" width="10" height="7">
+                </button>
+                <ul class="dropdown__menu" aria-label="Company submenu">
+                  <li><a href="#">About</a></li>
+                  <li><a href="#">Team</a></li>
+                  <li><a href="#">Blog</a></li>
+                  <li><a href="#">Careers</a></li>
+                </ul>
+              </li>
+
+              <!-- Connect Dropdown -->
+              <li class="nav__item dropdown">
+                <button class="dropdown__trigger" aria-expanded="false" aria-haspopup="true">
+                  Connect
+                  <img src="images/icon-arrow-light.svg" alt="" class="dropdown__arrow dropdown__arrow--light" width="10" height="7">
+                  <img src="images/icon-arrow-dark.svg" alt="" class="dropdown__arrow dropdown__arrow--dark" width="10" height="7">
+                </button>
+                <ul class="dropdown__menu" aria-label="Connect submenu">
+                  <li><a href="#">Contact</a></li>
+                  <li><a href="#">Newsletter</a></li>
+                  <li><a href="#">LinkedIn</a></li>
+                </ul>
+              </li>
+            </ul>
+
+            <div class="nav__actions">
+              <a href="#" class="nav__login">Login</a>
+              <a href="#" class="btn btn--primary btn--signup">Sign Up</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Hero Content -->
+      <div class="hero">
+        <h1 class="hero__title">A modern publishing platform</h1>
+        <p class="hero__subtitle">Grow your audience and build your online brand</p>
+        <div class="hero__cta">
+          <a href="#" class="btn btn--primary">Start for Free</a>
+          <a href="#" class="btn btn--outline">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Section: Designed for the Future -->
+    <section class="section section--future" aria-labelledby="future-heading">
+      <div class="container">
+        <h2 class="section__title" id="future-heading">Designed for the future</h2>
+        <div class="section__content section--future__content">
+          <div class="section--future__illustration">
+            <picture>
+              <source media="(min-width: 1024px)" srcset="images/illustration-editor-desktop.svg">
+              <img src="images/illustration-editor-desktop.svg" alt="Blogr editor interface on a desktop monitor" width="925" height="882" loading="lazy">
+            </picture>
+          </div>
+          <div class="section--future__text">
+            <article class="feature">
+              <h3 class="feature__title">Introducing an extensible editor</h3>
+              <p class="feature__desc">
+                Blogr features an exceedingly intuitive interface which lets you focus on one thing: creating content.
+                The editor supports management of multiple blogs and allows easy manipulation of embeds such as images,
+                videos, and Markdown. Extensibility with plugins and themes provide easy ways to add functionality or
+                change the looks of a blog.
+              </p>
+            </article>
+            <article class="feature">
+              <h3 class="feature__title">Robust content management</h3>
+              <p class="feature__desc">
+                Flexible content management enables users to easily move through posts. Increase the usability of your blog
+                by adding customized categories, sections, format, or flow. With this functionality, you're in full control.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: State of the Art Infrastructure -->
+    <section class="section section--infrastructure" aria-labelledby="infra-heading">
+      <div class="container">
+        <div class="section--infrastructure__content">
+          <div class="section--infrastructure__illustration">
+            <img src="images/illustration-phones.svg" alt="Blogr mobile app on smartphones" width="552" height="579" loading="lazy">
+          </div>
+          <div class="section--infrastructure__text">
+            <h2 class="section__title section__title--light" id="infra-heading">State of the Art Infrastructure</h2>
+            <p class="section__desc">
+              With reliability and speed in mind, worldwide data centers provide the backbone for ultra-fast connectivity.
+              This ensures your site will load instantly, no matter where your readers are, keeping your site competitive.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Features -->
+    <section class="section section--features" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section--features__content">
+          <div class="section--features__illustration">
+            <picture>
+              <source media="(min-width: 1024px)" srcset="images/illustration-laptop-desktop.svg">
+              <img src="images/illustration-laptop-desktop.svg" alt="Blogr platform on a laptop" width="874" height="786" loading="lazy">
+            </picture>
+          </div>
+          <div class="section--features__text">
+            <article class="feature">
+              <h3 class="feature__title">Free, open, simple</h3>
+              <p class="feature__desc">
+                Blogr is a free and open source application backed by a large community of helpful developers. It supports
+                features such as code syntax highlighting, RSS feeds, social media integration, third-party commenting tools,
+                and works seamlessly with Google Analytics. The architecture is clean and is relatively easy to learn.
+              </p>
+            </article>
+            <article class="feature">
+              <h3 class="feature__title">Powerful tooling</h3>
+              <p class="feature__desc">
+                Batteries included. We built a simple and straightforward CLI tool that makes customization and deployment a breeze,
+                but capable of producing even the most complicated sites.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <a href="#" class="footer__logo" aria-label="Blogr Home">
+          <img src="images/logo.svg" alt="Blogr" width="101" height="40">
+        </a>
+
+        <div class="footer__column">
+          <h4 class="footer__heading">Product</h4>
+          <ul class="footer__links">
+            <li><a href="#">Overview</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Marketplace</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Integrations</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <h4 class="footer__heading">Company</h4>
+          <ul class="footer__links">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Team</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__column">
+          <h4 class="footer__heading">Connect</h4>
+          <ul class="footer__links">
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Newsletter</a></li>
+            <li><a href="#">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__attribution">
+        <p>Challenge by <a href="#" target="_blank" rel="noopener noreferrer">Lassod</a>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

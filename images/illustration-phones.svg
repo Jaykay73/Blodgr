@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="552" height="579" viewBox="0 0 552 579" fill="none">
+  <!-- Phone illustration for infrastructure section -->
+  <!-- Background circle pattern -->
+  <circle cx="276" cy="290" r="280" fill="#2D2E40"/>
+  <circle cx="276" cy="290" r="250" fill="#3F4164"/>
+
+  <!-- Phone 1 (left, back) -->
+  <rect x="100" y="80" width="150" height="280" rx="20" fill="#1A1B2E"/>
+  <rect x="109" y="92" width="132" height="256" rx="12" fill="#2D2E40"/>
+  <rect x="116" y="104" width="118" height="200" rx="6" fill="#4B4D6A"/>
+  <rect x="145" y="320" width="60" height="4" rx="2" fill="#6E7191"/>
+
+  <!-- Phone 2 (center, front) -->
+  <rect x="195" y="50" width="165" height="310" rx="22" fill="#1A1B2E"/>
+  <rect x="205" y="63" width="145" height="284" rx="14" fill="#2D2E40"/>
+  <rect x="213" y="80" width="129" height="220" rx="6" fill="#4B4D6A"/>
+  <!-- App UI mockup -->
+  <rect x="223" y="92" width="109" height="30" rx="6" fill="#FF7B86"/>
+  <rect x="223" y="130" width="109" height="8" rx="4" fill="#6E7191"/>
+  <rect x="223" y="146" width="80" height="8" rx="4" fill="#6E7191"/>
+  <rect x="223" y="164" width="109" height="40" rx="6" fill="#4B4D6A"/>
+  <rect x="223" y="214" width="109" height="40" rx="6" fill="#4B4D6A"/>
+  <rect x="223" y="264" width="109" height="25" rx="6" fill="#FF8F70"/>
+  <rect x="250" y="320" width="55" height="4" rx="2" fill="#6E7191"/>
+
+  <!-- Phone 3 (right, back) -->
+  <rect x="300" y="100" width="150" height="270" rx="20" fill="#1A1B2E"/>
+  <rect x="309" y="112" width="132" height="246" rx="12" fill="#2D2E40"/>
+  <rect x="316" y="130" width="118" height="190" rx="6" fill="#4B4D6A"/>
+  <rect x="345" y="335" width="60" height="4" rx="2" fill="#6E7191"/>
+</svg>

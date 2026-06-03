@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="925" height="882" viewBox="0 0 925 882" fill="none">
+  <!-- Editor illustration for "Designed for the future" section -->
+  <!-- Main monitor body -->
+  <rect x="150" y="250" width="500" height="350" rx="16" fill="#2D2E40"/>
+  <rect x="170" y="270" width="460" height="290" rx="8" fill="#3F4164"/>
+  <!-- Screen content - code editor -->
+  <rect x="185" y="285" width="200" height="12" rx="6" fill="#FF7B86"/>
+  <rect x="395" y="285" width="220" height="12" rx="6" fill="#4B4D6A"/>
+  <rect x="185" y="310" width="430" height="8" rx="4" fill="#4B4D6A"/>
+  <rect x="185" y="328" width="380" height="8" rx="4" fill="#4B4D6A"/>
+  <rect x="185" y="346" width="400" height="8" rx="4" fill="#4B4D6A"/>
+  <rect x="185" y="364" width="350" height="8" rx="4" fill="#4B4D6A"/>
+  <rect x="185" y="382" width="390" height="8" rx="4" fill="#4B4D6A"/>
+  <rect x="185" y="400" width="300" height="8" rx="4" fill="#4B4D6A"/>
+  <rect x="185" y="420" width="250" height="8" rx="4" fill="#4B4D6A"/>
+  <rect x="185" y="438" width="370" height="8" rx="4" fill="#4B4D6A"/>
+  <!-- Monitor stand -->
+  <rect x="340" y="600" width="120" height="60" rx="6" fill="#2D2E40"/>
+  <rect x="280" y="660" width="240" height="20" rx="10" fill="#2D2E40"/>
+  <!-- Keyboard -->
+  <rect x="220" y="710" width="360" height="50" rx="10" fill="#2D2E40" transform="rotate(-5, 400, 735)"/>
+  <!-- Side design element -->
+  <circle cx="750" cy="380" r="180" fill="#F3F4F8"/>
+  <circle cx="780" cy="350" r="120" fill="#E8E9F0"/>
+  <circle cx="750" cy="420" r="60" fill="#DFE0EA"/>
+</svg>
